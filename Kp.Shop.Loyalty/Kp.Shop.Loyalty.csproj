@@ -11,16 +11,20 @@
     </ItemGroup>
 
     <ItemGroup>
+      <Folder Include="Controllers\" />
       <Folder Include="HostedServices\" />
       <Folder Include="Middlewares\" />
       <Folder Include="Migrations\" />
       <Folder Include="Models\Dtos\" />
-      <Folder Include="Models\Entities\" />
       <Folder Include="Models\Enums\" />
     </ItemGroup>
 
     <ItemGroup>
       <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Kp.Shop.Core\Kp.Shop.Core.csproj" />
     </ItemGroup>
 
 </Project>

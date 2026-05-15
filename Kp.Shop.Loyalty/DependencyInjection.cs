@@ -14,10 +14,9 @@ public static class DependencyInjection
         var connectionString = configuration.GetConnectionString("Shop");
         services.AddDbContext<LoyaltyContext>(o =>
         {
-            o.UseNpgsql(connectionString, opt => { opt.MigrationsHistoryTable("__EFMigrationsHistory", "orders"); });
+            o.UseNpgsql(connectionString, opt => { opt.MigrationsHistoryTable("__EFMigrationsHistory", "loyalty"); });
         });
 
-        services.AddScoped<SomeService>();
-        services.AddTransient<ISomeService, AnotherSomeService>();
+        services.AddScoped<CustomerService>();
     }
 }

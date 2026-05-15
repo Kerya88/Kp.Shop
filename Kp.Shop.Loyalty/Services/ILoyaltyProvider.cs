@@ -1,6 +1,6 @@
 ﻿namespace Kp.Shop.Loyalty.Services;
 
-public interface ISomeService
+public interface ILoyaltyProvider
 {
     
 }

@@ -1,8 +1,6 @@
 using System.Text;
 using System.Text.Json.Serialization;
 using Kp.Shop.Loyalty;
-using Kp.Shop.Loyalty.Services;
-using Kp.Shop.Loyalty.Services.Implementations;
 using Kp.Shop.Main.Utilities;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Mvc.ApplicationModels;
